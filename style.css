@@ -2176,12 +2176,12 @@ button.btn-primary { border: 0; }
   .chat-fab {
     right: calc(1rem + env(safe-area-inset-right, 0px));
     bottom: calc(1rem + env(safe-area-inset-bottom, 0px));
-    width: 56px; height: 56px;
+    width: 48px; height: 48px;
     border-radius: 20px;
   }
   .chat-fab:focus-visible { border-radius: 20px; }
   .chat-fab::before { border-radius: 25px; }
-  .chat-fab-icon { width: 35px; height: 30px; }
+  .chat-fab-icon { width: 30px; height: 25px; }
   .modal.chat-modal { padding: 0.75rem 0.75rem calc(0.75rem + env(safe-area-inset-bottom, 0px)); }
   .chat-modal .chat-dialog {
     border-radius: 26px;
