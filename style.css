@@ -1885,12 +1885,12 @@ button.btn-primary { border: 0; }
   z-index: -1;
   border-radius: 27px;
   background: linear-gradient(135deg, rgba(79, 140, 255, 0.7), rgba(154, 116, 245, 0.7));
-  filter: blur(14px);
+  filter: blur(4px);
   opacity: 0.45;
   pointer-events: none;
 }
 
-.chat-fab-icon { width: 34px; height: 29px; display: block; justify-self: center; align-self: center; filter: drop-shadow(0 0 6px rgba(255, 255, 255, 0.45)); }   /* smaller logo, centered in the button */
+.chat-fab-icon { width: 30px; height: 25px; display: block; justify-self: center; align-self: center; filter: drop-shadow(0 0 6px rgba(255, 255, 255, 0.45)); }   /* smaller logo, centered in the button */
 
 /* Name tag that slides out on hover / keyboard focus */
 .chat-fab-label {
